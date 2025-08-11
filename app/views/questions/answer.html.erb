@@ -1,0 +1,11 @@
+<h1>Stupid Coaching</h1>
+
+<div class="you">
+<p class= question> <%= @questions%> </p>
+<p>-You</p>
+</div>
+<div class="coach">
+<p class= "answer"> <%= @answer%> </p>
+<p>-Your coach</p>
+</div>
+<%= link_to "Ask a new question", ask_path, class: "link" %>
